@@ -25,7 +25,9 @@
 
 body {
 	margin: 0;
-	padding: 32px 20px;
+	padding: clamp(36px, 6vw, 64px) 20px;
+	font-size: 1.05rem;
+	font-family: "Courier New", Courier, monospace;
 	color: var(--text-color);
 	background: var(--bg-color);
 }
@@ -37,35 +39,36 @@ body {
 }
 
 h1 {
-	font-size: clamp(2.625rem, 10vw, 5.25rem);
+	font-size: clamp(2.625rem, 1rem + 7vw, 5.25rem);
 	font-family: 'Share', system-ui, sans-serif;
-	line-height: 0.9;
-	letter-spacing: clamp(-5px, -0.5vw, -1px);
-	margin-bottom: 24px;
+	font-weight: 700;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	margin: 0 0 24px;
 }
 
 p {
-	font-size: 1.05rem;
-	font-family: "Courier New", Courier, monospace;
-	color: var(--text-color);
 	line-height: 1.7;
 	max-width: 62ch;
 	width: 100%;
-	margin-bottom: 24px;
+	margin: 0 0 24px;
 	text-wrap: pretty;
 }
 
 ul {
-	margin: 16px 0 0;
+	margin: 12px 0 0;
 	padding: 0;
-	font-size: 1.05rem;
-	font-family: "Courier New", Courier, monospace;
-	color: var(--text-color);
 	list-style: none;
 	display: flex;
 	flex-wrap: wrap;
-	gap: 10px 16px;
+	gap: 4px 20px;
 	line-height: 1.5;
+}
+
+nav a {
+	display: inline-block;
+	padding: 6px 8px;
+	margin-inline: -8px;
 }
 
 a {
@@ -86,7 +89,7 @@ a:focus-visible {
 
 @media (max-width: 600px) {
 	body {
-		padding: 24px 16px;
+		padding: 28px 16px;
 	}
 
 	h1 {
@@ -99,7 +102,7 @@ a:focus-visible {
 	}
 
 	ul {
-		margin-top: 8px;
-		gap: 8px 14px;
+		margin-top: 4px;
+		gap: 4px 18px;
 	}
 }
