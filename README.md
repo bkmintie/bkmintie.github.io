@@ -5,7 +5,7 @@ Single-page personal portfolio site for Bryce Mintie.
 ## Stack
 - Static HTML + CSS
 - Google Fonts (`Share`)
-- Google Analytics 4 (`G-YG7LVQFBS3`)
+- Cloudflare Web Analytics (automatic edge injection)
 
 ## Local Preview
 Open `index.html` in a browser.
